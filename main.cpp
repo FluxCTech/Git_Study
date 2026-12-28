@@ -7,6 +7,8 @@ int main(void)
 
     cout << "Sendcond Commit\n" << endl;
 
+    cout << "Third Commit\n" << endl;
+
     return 0;
 }
 
