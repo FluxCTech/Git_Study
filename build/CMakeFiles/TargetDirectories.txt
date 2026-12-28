@@ -1,0 +1,3 @@
+D:/Users/Administrator/Desktop/Git_Study/build/CMakeFiles/main.dir
+D:/Users/Administrator/Desktop/Git_Study/build/CMakeFiles/edit_cache.dir
+D:/Users/Administrator/Desktop/Git_Study/build/CMakeFiles/rebuild_cache.dir
